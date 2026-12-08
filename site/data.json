@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-04",
-  "generated_at": "2026-12-05T07:26:27+00:00",
+  "as_of": "2026-12-07",
+  "generated_at": "2026-12-08T10:46:23+00:00",
   "source": "Yahoo",
   "stocks": [
     {
@@ -8,64 +8,64 @@
       "name": "苹果",
       "base_date": "2025-12-31",
       "base_close": 271.86,
-      "close": 345.87,
-      "ytd_pct": 27.22
+      "close": 349.46,
+      "ytd_pct": 28.54
     },
     {
       "ticker": "AMZN",
       "name": "亚马逊",
       "base_date": "2025-12-31",
       "base_close": 230.82,
-      "close": 254.52,
-      "ytd_pct": 10.27
+      "close": 255.26,
+      "ytd_pct": 10.59
     },
     {
       "ticker": "META",
       "name": "Meta",
       "base_date": "2025-12-31",
       "base_close": 660.09,
-      "close": 625.7,
-      "ytd_pct": -5.21
+      "close": 650.6,
+      "ytd_pct": -1.44
     },
     {
       "ticker": "MSFT",
       "name": "微软",
       "base_date": "2025-12-31",
       "base_close": 483.62,
-      "close": 450.0,
-      "ytd_pct": -6.95
-    },
-    {
-      "ticker": "TSLA",
-      "name": "特斯拉",
-      "base_date": "2025-12-31",
-      "base_close": 449.72,
-      "close": 410.65,
-      "ytd_pct": -8.69
+      "close": 458.57,
+      "ytd_pct": -5.18
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet",
       "base_date": "2025-12-31",
       "base_close": 313.0,
-      "close": 285.39,
-      "ytd_pct": -8.82
+      "close": 287.75,
+      "ytd_pct": -8.07
+    },
+    {
+      "ticker": "TSLA",
+      "name": "特斯拉",
+      "base_date": "2025-12-31",
+      "base_close": 449.72,
+      "close": 368.12,
+      "ytd_pct": -18.14
     },
     {
       "ticker": "NVDA",
       "name": "英伟达",
       "base_date": "2025-12-31",
       "base_close": 186.5,
-      "close": 138.81,
-      "ytd_pct": -25.57
+      "close": 130.87,
+      "ytd_pct": -29.83
     }
   ],
   "qqq": {
     "ticker": "QQQ",
-    "close": 654.41,
+    "close": 644.16,
     "peak_close": 759.66,
     "peak_date": "2026-10-06",
-    "drawdown_pct": 13.85,
+    "drawdown_pct": 15.2,
     "source": "Yahoo"
   }
 }
