@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-18",
-  "generated_at": "2026-12-19T04:54:15+00:00",
+  "as_of": "2026-12-21",
+  "generated_at": "2026-12-22T06:31:27+00:00",
   "source": "Yahoo",
   "stocks": [
     {
@@ -8,64 +8,64 @@
       "name": "苹果",
       "base_date": "2025-12-31",
       "base_close": 271.86,
-      "close": 337.76,
-      "ytd_pct": 24.24
+      "close": 342.01,
+      "ytd_pct": 25.8
     },
     {
       "ticker": "AMZN",
       "name": "亚马逊",
       "base_date": "2025-12-31",
       "base_close": 230.82,
-      "close": 264.38,
-      "ytd_pct": 14.54
+      "close": 269.62,
+      "ytd_pct": 16.81
     },
     {
       "ticker": "META",
       "name": "Meta",
       "base_date": "2025-12-31",
       "base_close": 660.09,
-      "close": 712.46,
-      "ytd_pct": 7.93
+      "close": 722.49,
+      "ytd_pct": 9.45
     },
     {
       "ticker": "MSFT",
       "name": "微软",
       "base_date": "2025-12-31",
       "base_close": 483.62,
-      "close": 452.15,
-      "ytd_pct": -6.51
+      "close": 458.76,
+      "ytd_pct": -5.14
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet",
       "base_date": "2025-12-31",
       "base_close": 313.0,
-      "close": 282.49,
-      "ytd_pct": -9.75
+      "close": 290.16,
+      "ytd_pct": -7.3
     },
     {
       "ticker": "TSLA",
       "name": "特斯拉",
       "base_date": "2025-12-31",
       "base_close": 449.72,
-      "close": 393.33,
-      "ytd_pct": -12.54
+      "close": 391.54,
+      "ytd_pct": -12.94
     },
     {
       "ticker": "NVDA",
       "name": "英伟达",
       "base_date": "2025-12-31",
       "base_close": 186.5,
-      "close": 141.22,
-      "ytd_pct": -24.28
+      "close": 141.44,
+      "ytd_pct": -24.16
     }
   ],
   "qqq": {
     "ticker": "QQQ",
-    "close": 677.9,
+    "close": 677.99,
     "peak_close": 759.66,
     "peak_date": "2026-10-06",
-    "drawdown_pct": 10.76,
+    "drawdown_pct": 10.75,
     "source": "Yahoo"
   }
 }
